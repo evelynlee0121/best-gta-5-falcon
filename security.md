@@ -193,4 +193,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*GTA 5 Online · Updated 2026-12-05 · Shared under the MIT License*
+*GTA 5 Online · Updated 2026-12-06 · Shared under the MIT License*
